@@ -3,3 +3,4 @@ Flask-SQLAlchemy
 gunicorn
 pytest
 psycopg[binary]
+python-dotenv

@@ -2,7 +2,8 @@
 import os
 from datetime import datetime, timezone
 from functools import wraps
-
+from dotenv import load_dotenv
+load_dotenv()
 from flask import (
     Flask,
     flash,
